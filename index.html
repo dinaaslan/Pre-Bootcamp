@@ -1,0 +1,68 @@
+<DOCTYPE class="html">
+<html = lang "en">
+    <head> 
+        <title> Registration Form </title>
+    </head>
+    <body>
+        <h1> Registration Form </h1>
+        <form> 
+            <div> 
+                <label for="first_name">First Name*</label> 
+                <input type="text" name="firt_name" id="first_name"/>  
+            </div> 
+            <div> 
+                <label for="last_name">Last Name*</label>
+                <input type="text" name="last_name" id="last_name"/> 
+            </div>
+            <div>
+                <Label for="email_address">Email Address*</Label>
+                <input type="text" name="email_address" id="email_address"/>
+            </div>
+            <div>
+                <Label for="password">Password*</Label>  
+                <input type="password" name="password" id="password"/>
+            </div>
+            <div> 
+                <Label for="confirm_password">Confirm Password*</Label>
+                <input type="password" name="confirm_password" id="confirm_password"/> 
+            </div>
+            <div> 
+                <Label for="date">Birthday</Label>  
+                <input type="date" name="birthday" id="birthday"/>
+            </div>
+            <div> 
+                <Lable for="gender_identity">Gener Identity</Lable>
+            </div>
+            <div>
+                <input type="radio" name="gender_identity" value="male" id="male"/>
+                <Label for="male">Male</Label>
+                <input type="radio" name="gender_identity" value="female" id="female"/>
+                <Label for="female">Female</Label>
+                <input type="radio" name="gender_identity" value="non-binary" id="non-binary"/>
+                <Label for="non-binary">Non-binary</Label>
+                <input type="radio" name="gender_identity" id="i prefer not to answer"/>
+                <Label for="i prefer not to answer">I prefer not to answer</Label>
+            </div>
+            <div>
+                <label for="description">A short description about yourself:</label>
+            </div>
+            <div>
+                <textarea name="description" id="description"></textarea>
+            </div>
+            <div>
+                <label for="favorite_language">Favorite Lanague:</label>
+                <select name="favorite_language" id="favorite_language">
+                    <option>JavaScript</option>
+                    <option value="java">Java</option>
+                    <option value="c#">C#</option>
+                    <option value="python">Python</option>
+                </select>
+            </div>
+            <div>
+                <input type="checkbox" name="agree" id="agree">
+                <label for="agree">Yes, I would like to recieve periodic email updates</label> 
+            </div>
+                <button value="sumbit">Create Account</button>
+            <p>*indicates a required field</p>
+        </form>
+    </body>
